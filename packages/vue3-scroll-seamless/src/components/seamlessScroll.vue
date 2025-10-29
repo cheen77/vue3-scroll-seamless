@@ -245,7 +245,8 @@ async function _initMove() {
 
     let initTimer = null;
     copyHtml.value = slotList.value.innerHTML;
-    gap.value = Math.ceil(realBox.value.offsetHeight / copyHtml.value.clientHeight )
+   // gap.value = Math.ceil(realBox.value.offsetHeight / copyHtml.value.clientHeight )
+    gap.value = Math.ceil(realBox.value.offsetHeight / slotList.value.clientHeight);
     if (initTimer) clearTimeout(initTimer);
     initTimer = setTimeout(() => {
       initData.realBoxHeight = realBox.value.offsetHeight;
